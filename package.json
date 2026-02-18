@@ -1,0 +1,26 @@
+{
+  "name": "analytics-api-redis-rate-limit",
+  "version": "1.0.0",
+  "description": "Analytics API with Redis caching and rate limiting",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest --runInBand"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "roots": ["<rootDir>/tests"]
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "redis": "^4.6.7",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.1",
+    "supertest": "^6.4.6",
+    "nodemon": "^3.0.1"
+  }
+}
